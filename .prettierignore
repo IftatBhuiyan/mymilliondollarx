@@ -1,0 +1,8 @@
+dist
+coverage
+node_modules
+public/models
+design/references
+design/concepts
+*.md
+pnpm-lock.yaml

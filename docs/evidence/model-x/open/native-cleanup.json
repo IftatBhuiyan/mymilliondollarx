@@ -1,0 +1,143 @@
+{
+  "mode": "open",
+  "source": "/Users/iftatbhuiyan/Downloads/tesla_model_x_part_2.glb",
+  "source_bytes": 43295028,
+  "source_sha256": "2ac21a77a162bfda4cb95aaddba7d6c221c72d4a6be100ad81214a8a0103bfa6",
+  "target_source": "/private/tmp/million-dollar-x-sketchfab-glb-audit/open-source-targets.json",
+  "coordinate_match_tolerance_m": 0.00015,
+  "target_unique_keys": 539,
+  "matched_unique_keys": 539,
+  "matched_occurrences_by_material": {
+    "Matte__FF000000": 539,
+    "Color_A06": 261,
+    "Matte__FF7D7D7D": 70,
+    "Matte__FF99991": 208
+  },
+  "native_coverage_dedupe": {
+    "black_before": 315018,
+    "nonblack_unique_keys": 574379,
+    "external_overlap_occurrences_removed": 299464,
+    "external_overlap_unique_keys_covered": 299446,
+    "internal_duplicate_occurrences_removed": 4437,
+    "retained_black_unique": 11117,
+    "coverage_assertion": true,
+    "retained_uniqueness_assertion": true,
+    "zero_retained_cross_overlap_assertion": true
+  },
+  "removed_objects": [
+    {
+      "object": "Material2.003",
+      "material": "edge_color252525255",
+      "triangles": 0,
+      "reason": "source line-edge primitive"
+    },
+    {
+      "object": "Material2.017",
+      "material": "edge_color25510150255",
+      "triangles": 0,
+      "reason": "source line-edge primitive"
+    },
+    {
+      "object": "Material2.018",
+      "material": "edge_color202020255",
+      "triangles": 0,
+      "reason": "source line-edge primitive"
+    },
+    {
+      "object": "Material2.023",
+      "material": "edge_color147147147255",
+      "triangles": 0,
+      "reason": "source line-edge primitive"
+    },
+    {
+      "object": "Material2.028",
+      "material": "edge_color1207917255",
+      "triangles": 0,
+      "reason": "source line-edge primitive"
+    },
+    {
+      "object": "Material2.029",
+      "material": "edge_color167163160255",
+      "triangles": 0,
+      "reason": "source line-edge primitive"
+    },
+    {
+      "object": "Material2.031",
+      "material": "edge_color303030255",
+      "triangles": 0,
+      "reason": "source line-edge primitive"
+    },
+    {
+      "object": "Material2.033",
+      "material": "edge_color170550255",
+      "triangles": 0,
+      "reason": "source line-edge primitive"
+    },
+    {
+      "object": "Material2.034",
+      "material": "edge_color434343255",
+      "triangles": 0,
+      "reason": "source line-edge primitive"
+    },
+    {
+      "object": "Material2.035",
+      "material": "edge_color292929255",
+      "triangles": 0,
+      "reason": "source line-edge primitive"
+    },
+    {
+      "object": "Material3.055",
+      "material": "0134_DimGray_1",
+      "triangles": 1692,
+      "reason": "custom plate assemblies"
+    },
+    {
+      "object": "Material3.056",
+      "material": "MyFrontMaterial1",
+      "triangles": 6336,
+      "reason": "custom plate assemblies"
+    },
+    {
+      "object": "Material3.057",
+      "material": "Color_003_1",
+      "triangles": 192,
+      "reason": "custom plate assemblies"
+    },
+    {
+      "object": "Material2.036",
+      "material": "material_84",
+      "triangles": 8,
+      "reason": "broken image plane"
+    },
+    {
+      "object": "Material2.004",
+      "material": "Translucent_Glass_Gray_2",
+      "triangles": 645,
+      "reason": "exact redundant windshield subset"
+    }
+  ],
+  "neutral_insert_triangles": 960,
+  "destination": "/private/tmp/million-dollar-x-sketchfab-glb-audit/native-final/model-x-open-raw.glb",
+  "destination_bytes": 30595456,
+  "destination_sha256": "ce31988fbcf09a18bca917a497da8a04709e7f9a5889ec841a258aa3d3c66b95",
+  "mesh_objects": 81,
+  "materials": 85,
+  "triangles": 862366,
+  "bounds_min_m": [
+    -1.709274,
+    -2.518408,
+    -0.0
+  ],
+  "bounds_max_m": [
+    1.709274,
+    2.518408,
+    2.21576
+  ],
+  "dimensions_m": [
+    3.418548,
+    5.036817,
+    2.21576
+  ],
+  "import_seconds": 2.309,
+  "export_seconds": 0.62
+}

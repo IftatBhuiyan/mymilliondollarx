@@ -1,0 +1,21 @@
+{
+  "status": "superseded-legacy-collada-derivative-evidence",
+  "superseded_by": "native-cleanup.json",
+  "note": "Retained only to document the rejected earlier COLLADA-derived repair; this is not evidence for the current published native-source GLB.",
+  "target_object": "Mesh_0",
+  "interior_counterpart": "Mesh_69",
+  "comparison_key": "exact float32 XYZ coordinates per vertex; three vertices sorted to ignore winding",
+  "black_material": "Matte__FF000000",
+  "black_triangles_before": 306430,
+  "black_external_overlap_removed": 181516,
+  "black_internal_duplicate_extras_removed": 3466,
+  "black_unique_triangles_retained_before_gltfpack": 121448,
+  "redundant_glass_material": "__Translucent_Glass_Gray_2",
+  "glass_exact_subset_of": "lob_steklo__spec",
+  "redundant_glass_triangles_removed": 645,
+  "total_triangles_removed_before_gltfpack": 185627,
+  "source_sha256": "e855fc23b52f313587131975c55e00d5c5749791fb40aea673a4f521e91205cf",
+  "source_bytes": 6485744,
+  "result_sha256": "8f584bd1399b34148c429f283798f401e25576855be7a98e9c2ccd473d97f977",
+  "result_bytes": 5062048
+}

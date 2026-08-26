@@ -1,0 +1,49 @@
+{
+  "mode": "closed",
+  "source": "/Users/iftatbhuiyan/Downloads/tesla_model_x_part_1.glb",
+  "source_bytes": 31210984,
+  "source_sha256": "6134208bfc34e2be7dada0b328167de020f30b77d9522900b343e96953744024",
+  "target_source": "/private/tmp/million-dollar-x-sketchfab-glb-audit/closed-source-targets.json",
+  "coordinate_match_tolerance_m": 0.00015,
+  "target_unique_keys": 557,
+  "matched_unique_keys": 557,
+  "matched_occurrences_by_material": {
+    "Matte__FFFFFFFF": 14,
+    "Color_M08": 557,
+    "Matte__FF7D7D7D": 335,
+    "Matte__FF99991": 208
+  },
+  "native_coverage_dedupe": null,
+  "removed_objects": [
+    {
+      "object": "Material2.012",
+      "material": "edge_color303030255",
+      "triangles": 0,
+      "reason": "source line-edge primitive"
+    }
+  ],
+  "neutral_insert_triangles": 960,
+  "destination": "/private/tmp/million-dollar-x-sketchfab-glb-audit/native-final/model-x-closed-raw.glb",
+  "destination_bytes": 29814772,
+  "destination_sha256": "7c06f62e77fe329dd7094f1e4f87f950de2d60c4a9820fe3f02fc5588366471c",
+  "mesh_objects": 66,
+  "materials": 60,
+  "triangles": 845925,
+  "bounds_min_m": [
+    -1.135573,
+    -2.518408,
+    0.0
+  ],
+  "bounds_max_m": [
+    1.135573,
+    2.518408,
+    1.671767
+  ],
+  "dimensions_m": [
+    2.271147,
+    5.036816,
+    1.671767
+  ],
+  "import_seconds": 1.761,
+  "export_seconds": 0.519
+}

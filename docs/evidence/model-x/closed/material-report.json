@@ -1,0 +1,1123 @@
+[
+  {
+    "objects": 8,
+    "triangles": 85240,
+    "object_names": [
+      "Mesh_2",
+      "Mesh_2.001",
+      "Mesh_10",
+      "Mesh_10.001",
+      "Mesh_20",
+      "Mesh_20.001",
+      "Mesh_28",
+      "Mesh_28.001"
+    ],
+    "min": [
+      -0.90434,
+      -1.83073,
+      0.11987
+    ],
+    "max": [
+      0.90385,
+      1.66917,
+      0.65197
+    ],
+    "material": "__Snow_1"
+  },
+  {
+    "objects": 5,
+    "triangles": 618355,
+    "object_names": [
+      "Mesh_0",
+      "Mesh_15",
+      "Mesh_15.001",
+      "Mesh_33",
+      "Mesh_33.001"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.07482
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Color_M08"
+  },
+  {
+    "objects": 5,
+    "triangles": 586787,
+    "object_names": [
+      "Mesh_0",
+      "Mesh_17",
+      "Mesh_17.001",
+      "Mesh_35",
+      "Mesh_35.001"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.1106
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF20201"
+  },
+  {
+    "objects": 5,
+    "triangles": 587947,
+    "object_names": [
+      "Mesh_0",
+      "Mesh_18",
+      "Mesh_18.001",
+      "Mesh_36",
+      "Mesh_36.001"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.1182
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF7D7D7D_"
+  },
+  {
+    "objects": 5,
+    "triangles": 586163,
+    "object_names": [
+      "Mesh_0",
+      "Mesh_16",
+      "Mesh_16.001",
+      "Mesh_34",
+      "Mesh_34.001"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "b_rim__env_3_spe"
+  },
+  {
+    "objects": 4,
+    "triangles": 28912,
+    "object_names": [
+      "Mesh_14",
+      "Mesh_14.001",
+      "Mesh_32",
+      "Mesh_32.001"
+    ],
+    "min": [
+      -0.99645,
+      -1.87256,
+      0.07482
+    ],
+    "max": [
+      0.99599,
+      1.7216,
+      0.70066
+    ],
+    "material": "Matte__FFFFFF1"
+  },
+  {
+    "objects": 4,
+    "triangles": 192,
+    "object_names": [
+      "Mesh_8",
+      "Mesh_8.001",
+      "Mesh_26",
+      "Mesh_26.001"
+    ],
+    "min": [
+      -0.8939,
+      -1.3783,
+      0.41978
+    ],
+    "max": [
+      0.89341,
+      1.6074,
+      0.43776
+    ],
+    "material": "__Black_"
+  },
+  {
+    "objects": 4,
+    "triangles": 7488,
+    "object_names": [
+      "Mesh_4",
+      "Mesh_4.001",
+      "Mesh_22",
+      "Mesh_22.001"
+    ],
+    "min": [
+      -0.89657,
+      -1.74171,
+      0.20891
+    ],
+    "max": [
+      0.89608,
+      1.58015,
+      0.56297
+    ],
+    "material": "__Charcoal_1"
+  },
+  {
+    "objects": 4,
+    "triangles": 5944,
+    "object_names": [
+      "Mesh_7",
+      "Mesh_7.001",
+      "Mesh_25",
+      "Mesh_25.001"
+    ],
+    "min": [
+      -0.91587,
+      -1.52582,
+      0.28124
+    ],
+    "max": [
+      0.91538,
+      1.69207,
+      0.57634
+    ],
+    "material": "__Color_A01_1"
+  },
+  {
+    "objects": 4,
+    "triangles": 1004,
+    "object_names": [
+      "Mesh_9",
+      "Mesh_9.001",
+      "Mesh_27",
+      "Mesh_27.001"
+    ],
+    "min": [
+      -0.90416,
+      -1.52103,
+      0.28009
+    ],
+    "max": [
+      0.90368,
+      1.69207,
+      0.56674
+    ],
+    "material": "__Color_A01_3"
+  },
+  {
+    "objects": 4,
+    "triangles": 376,
+    "object_names": [
+      "Mesh_5",
+      "Mesh_5.001",
+      "Mesh_23",
+      "Mesh_23.001"
+    ],
+    "min": [
+      -0.90427,
+      -1.57008,
+      0.38052
+    ],
+    "max": [
+      0.90378,
+      1.40852,
+      0.39134
+    ],
+    "material": "__DarkGray_"
+  },
+  {
+    "objects": 4,
+    "triangles": 32016,
+    "object_names": [
+      "Mesh_6",
+      "Mesh_6.001",
+      "Mesh_24",
+      "Mesh_24.001"
+    ],
+    "min": [
+      -0.91587,
+      -1.52752,
+      0.28009
+    ],
+    "max": [
+      0.91538,
+      1.69207,
+      0.57634
+    ],
+    "material": "__DarkRed_"
+  },
+  {
+    "objects": 4,
+    "triangles": 96,
+    "object_names": [
+      "Mesh_12",
+      "Mesh_12.001",
+      "Mesh_30",
+      "Mesh_30.001"
+    ],
+    "min": [
+      -0.8611,
+      -1.40233,
+      0.44144
+    ],
+    "max": [
+      0.86061,
+      1.60509,
+      0.48933
+    ],
+    "material": "__LightGray_"
+  },
+  {
+    "objects": 4,
+    "triangles": 10176,
+    "object_names": [
+      "Mesh_3",
+      "Mesh_3.001",
+      "Mesh_21",
+      "Mesh_21.001"
+    ],
+    "min": [
+      -0.85907,
+      -1.83073,
+      0.11987
+    ],
+    "max": [
+      0.85859,
+      1.66917,
+      0.65197
+    ],
+    "material": "__Red_Glass_1"
+  },
+  {
+    "objects": 4,
+    "triangles": 16,
+    "object_names": [
+      "Mesh_13",
+      "Mesh_13.001",
+      "Mesh_31",
+      "Mesh_31.001"
+    ],
+    "min": [
+      -0.865,
+      -1.39923,
+      0.44275
+    ],
+    "max": [
+      0.86451,
+      1.60664,
+      0.48938
+    ],
+    "material": "__Red_Glass_2"
+  },
+  {
+    "objects": 4,
+    "triangles": 832,
+    "object_names": [
+      "Mesh_11",
+      "Mesh_11.001",
+      "Mesh_29",
+      "Mesh_29.001"
+    ],
+    "min": [
+      -0.91195,
+      -1.48167,
+      0.32303
+    ],
+    "max": [
+      0.91146,
+      1.66873,
+      0.53092
+    ],
+    "material": "__Red_Glass_6"
+  },
+  {
+    "objects": 4,
+    "triangles": 51840,
+    "object_names": [
+      "Mesh_1",
+      "Mesh_1.001",
+      "Mesh_19",
+      "Mesh_19.001"
+    ],
+    "min": [
+      -1.01587,
+      -1.9469,
+      0.0
+    ],
+    "max": [
+      1.01538,
+      1.79681,
+      0.77594
+    ],
+    "material": "material_44"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Color_M00"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Color_M09"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__73000000_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__91330000_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__CC330000_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF000000"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF000000_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF050505_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF070707_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF090909_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF0B0B0B_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF202020_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF330000_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF333333_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF660000_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF66661"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF666666_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF66717D_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF99991"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FF999999_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FFCC99CC"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FFCCCCCC"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FFFFFFFF"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "Matte__FFFFFFFF_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "__Color_A05_1"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "__Color_A05_2"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "alcantara__spec_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "alck6__spec_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "b_fabric__spec_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "carbon_normal_sp"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "d_buttons__spec_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "d_carpet__spec_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "d_dash__spec_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "d_fabric__spec_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "d_paddle__spec_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "g_seat__spec_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "leftflash__spec_"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "lob_steklo__spec"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "rightflash__spec"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "vehiclelights1"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "vehiclelights2"
+  },
+  {
+    "objects": 1,
+    "triangles": 585683,
+    "object_names": [
+      "Mesh_0"
+    ],
+    "min": [
+      -1.13562,
+      -2.51831,
+      0.15979
+    ],
+    "max": [
+      1.13562,
+      2.51831,
+      1.67175
+    ],
+    "material": "vehiclelights4"
+  }
+]

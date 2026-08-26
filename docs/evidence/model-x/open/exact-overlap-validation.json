@@ -1,0 +1,37 @@
+{
+  "status": "superseded-legacy-collada-derivative-evidence",
+  "superseded_by": "native-cleanup.json",
+  "note": "Retained only to document the rejected earlier COLLADA-derived repair; this is not evidence for the current published native-source GLB.",
+  "result_sha256": "8f584bd1399b34148c429f283798f401e25576855be7a98e9c2ccd473d97f977",
+  "bytes": 5062048,
+  "gzip_9_bytes": 3548903,
+  "gltfpack_triangles": 821664,
+  "gltfpack_draws": 122,
+  "gltfpack_instances": 234,
+  "materials": 69,
+  "textures": 0,
+  "animations": 0,
+  "blender_reimport_black_triangles": 121411,
+  "blender_reimport_black_unique_keys": 121411,
+  "blender_reimport_black_external_overlap_occurrences": 0,
+  "blender_reimport_black_internal_duplicate_extras": 0,
+  "blender_reimport_redundant_glass_triangles": 0,
+  "bounds_min_m": [-1.709229, -2.518311, -0.000012],
+  "bounds_max_m": [1.709229, 2.518311, 2.215820],
+  "dimensions_m": [3.418457, 5.036621, 2.215832],
+  "visual_checks": [
+    "front",
+    "rear",
+    "side",
+    "three-quarter",
+    "cockpit"
+  ],
+  "preserved": [
+    "open-door silhouette",
+    "installed wheels and brakes",
+    "lights and nonredundant glass",
+    "seats and interior",
+    "neutral steering-hub insert",
+    "badge and plate cleanup"
+  ]
+}
