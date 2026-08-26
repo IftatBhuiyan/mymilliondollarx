@@ -660,4 +660,4 @@ Acceptance status:
 ### Baseline commit whitespace checkpoint
 
 - The initial root commit was created as `66a005c` with the required message `Commit #1 - Complete Million Dollar Model X M1 prototype`, making the previously untracked project recoverable.
-- The pre-commit cached whitespace check reported legacy trailing blank lines in `.gitignore`, `.nvmrc`, and `Implement.md`, plus Markdown hard-break spaces in four design/risk documents. Because the command chain did not stop before the commit, these are being corrected in a scoped follow-up and rechecked rather than calling the baseline clean prematurely.
+- The pre-commit cached whitespace check reported legacy trailing blank lines in `.gitignore`, `.nvmrc`, and `Implement.md`, plus Markdown hard-break spaces in four design/risk documents. Because the command chain did not stop before the commit, these were corrected and rechecked in scoped follow-up commit `26e9141`; `git diff --check` passed and the working tree returned clean.
