@@ -1,6 +1,7 @@
 # FSD Visuals
 
-Status: **saved future UI direction; deferred until after the current M1 baseline**  
+Status: **saved future UI direction; deferred until after the current M1 baseline**
+
 Recorded: 2026-08-13
 
 ## Change request

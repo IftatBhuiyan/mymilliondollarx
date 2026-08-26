@@ -656,3 +656,8 @@ Acceptance status:
 | M4 hosting/domain/monitoring/public operation | Deferred | No provider, remote, domain, or public deployment is configured |
 
 - Rollback status: no rollback trigger fired for the automated M1 slice. The project must not be called payment-ready, installation-ready, or public-launch-ready. Final real-WebGL desktop/mobile interaction evidence remains the only local technical acceptance blocker; production work also remains gated by the explicit M2–M4 decisions above.
+
+### Baseline commit whitespace checkpoint
+
+- The initial root commit was created as `66a005c` with the required message `Commit #1 - Complete Million Dollar Model X M1 prototype`, making the previously untracked project recoverable.
+- The pre-commit cached whitespace check reported legacy trailing blank lines in `.gitignore`, `.nvmrc`, and `Implement.md`, plus Markdown hard-break spaces in four design/risk documents. Because the command chain did not stop before the commit, these are being corrected in a scoped follow-up and rechecked rather than calling the baseline clean prematurely.

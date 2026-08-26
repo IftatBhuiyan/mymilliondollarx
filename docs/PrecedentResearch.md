@@ -1,6 +1,7 @@
 # Precedent Research: Million Dollar Model X
 
-**Reviewed:** 2026-08-13  
+**Reviewed:** 2026-08-13
+
 **Scope:** Public precedents for turning a finite advertising surface into a million-dollar campaign, with emphasis on The Million Dollar Homepage, Million Dollar Toilet, and the earlier Tesla Model 3 project called The Million Dollar Car.
 
 ## Evidence standard

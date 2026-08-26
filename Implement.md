@@ -119,4 +119,3 @@ Work is done only when all of the following are true:
 - any changed goal, plan, setup, or policy document is current;
 - privacy, security, performance, and rollback implications have been addressed where relevant;
 - the final diff is scoped, reviewable, and free of unrelated changes.
-

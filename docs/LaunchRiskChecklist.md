@@ -1,7 +1,9 @@
 # Million Dollar Model X — Launch Risk Checklist
 
-Last researched: 2026-08-13  
-Project stage: M0 / WP0.1 risk research  
+Last researched: 2026-08-13
+
+Project stage: M0 / WP0.1 risk research
+
 Status: Working launch gate; not legal, tax, insurance, or vehicle-safety advice
 
 ## Purpose and use

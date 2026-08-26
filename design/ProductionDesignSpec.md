@@ -1,7 +1,9 @@
 # Direction D — Production Design Specification
 
-Status: **accepted production direction for M1 / WP1.1**  
-Native reference viewport: **1536 × 1024**  
+Status: **accepted production direction for M1 / WP1.1**
+
+Native reference viewport: **1536 × 1024**
+
 Reference states:
 
 - `design/concepts/direction-d-object-stage.png` — default object stage
