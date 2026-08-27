@@ -17,11 +17,11 @@ The local bootstrap is complete. The owner authorized a GitHub Pages public prot
 - repository: `https://github.com/IftatBhuiyan/mymilliondollarx`;
 - source branch: `main`;
 - Pages source: GitHub Actions;
-- interim public URL: `https://iftatbhuiyan.github.io/mymilliondollarx/`;
+- GitHub Pages project URL: `https://iftatbhuiyan.github.io/mymilliondollarx/` (redirected after a custom domain is configured);
 - workflow: `.github/workflows/deploy-pages.yml`;
 - deploy artifact: `dist` only;
 - deployment base: `actions/configure-pages` `base_path`, passed to Vite as `VITE_BASE_PATH`;
-- custom domain: owner will enter and verify it in GitHub Pages, then configure registrar DNS; a custom-workflow Pages site does not require a committed `CNAME` file.
+- custom domain: `www.mymilliondollarx.com` is entered in GitHub Pages, but its current CNAME still targets `ext-sq.squarespace.com`; the owner must point it to `iftatbhuiyan.github.io` and complete GitHub's DNS/HTTPS verification. A custom-workflow Pages site does not require a committed `CNAME` file.
 
 Every push to `main` runs the locked dependency install, test/typecheck/lint/format gates, Pages-aware production build, artifact upload, and deployment. `workflow_dispatch` permits a manual rerun. The workflow pins GitHub-owned actions to reviewed commit SHAs and uses the repository's exact Node `22.22.2` and pnpm `11.21.0` declarations.
 
