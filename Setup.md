@@ -12,6 +12,19 @@ Last verified: 2026-08-27 in `/Users/iftatbhuiyan/MillionDollarX`.
 
 The local bootstrap is complete. The owner authorized a GitHub Pages public prototype; custom-domain connection remains owner-controlled. Data, commerce, monitoring, fulfillment, and broader production operations have not started.
 
+### GitHub Pages public-preview setup
+
+- repository: `https://github.com/IftatBhuiyan/mymilliondollarx`;
+- source branch: `main`;
+- Pages source: GitHub Actions;
+- interim public URL: `https://iftatbhuiyan.github.io/mymilliondollarx/`;
+- workflow: `.github/workflows/deploy-pages.yml`;
+- deploy artifact: `dist` only;
+- deployment base: `actions/configure-pages` `base_path`, passed to Vite as `VITE_BASE_PATH`;
+- custom domain: owner will enter and verify it in GitHub Pages, then configure registrar DNS; a custom-workflow Pages site does not require a committed `CNAME` file.
+
+Every push to `main` runs the locked dependency install, test/typecheck/lint/format gates, Pages-aware production build, artifact upload, and deployment. `workflow_dispatch` permits a manual rerun. The workflow pins GitHub-owned actions to reviewed commit SHAs and uses the repository's exact Node `22.22.2` and pnpm `11.21.0` declarations.
+
 ## Open production setup decisions
 
 - **Content model:** choose production CMS/database/storage boundaries after the source-controlled prototype.
@@ -34,7 +47,7 @@ Currently observed:
 - `zsh` shell;
 - workspace path listed above.
 
-Production prerequisites still to establish:
+Remaining production prerequisites:
 
 1. Keep the owner-created public GitHub remote and protected/reviewed `main` release history recoverable.
 2. Preserve the GitHub Pages public-preview boundary; define a revenue-ready production environment separately before commerce.
