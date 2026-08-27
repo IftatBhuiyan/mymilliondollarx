@@ -276,6 +276,52 @@ describe('App', () => {
     expect(
       screen.getByRole('link', { name: 'Open Placement Studio' }),
     ).toHaveAttribute('href', '#studio')
+    expect(
+      screen.getByRole('link', {
+        name: 'Brand my Model X in the Placement Studio',
+      }),
+    ).toHaveAttribute('href', '#studio')
+    expect(screen.getByText('Brand my Model X')).toBeInTheDocument()
+    expect(screen.getByText('Put your brand in motion')).toBeInTheDocument()
+
+    const infoButton = screen.getByRole('button', {
+      name: 'How Model X sponsorship works',
+    })
+    expect(infoButton).toHaveAttribute('aria-expanded', 'false')
+    fireEvent.click(infoButton)
+    expect(infoButton).toHaveAttribute('aria-expanded', 'true')
+    expect(
+      screen.getByRole('heading', { name: 'How sponsorship works' }),
+    ).toBeInTheDocument()
+    expect(screen.getByText(/deep-blue wrap/i)).toBeInTheDocument()
+    expect(
+      screen.getByText(/standard planning term is 12 months/i),
+    ).toBeInTheDocument()
+    expect(
+      screen.getByText(/operational life of this specific campaign vehicle/i),
+    ).toBeInTheDocument()
+    expect(
+      screen.getByText(/\$1,000,000 in gross sponsorship sales/i),
+    ).toBeInTheDocument()
+    expect(
+      screen.getByRole('link', { name: 'Contact me to work out the details' }),
+    ).toHaveAttribute(
+      'href',
+      'mailto:iftatbhuiyan100@gmail.com?subject=Million%20Dollar%20Model%20X%20sponsorship',
+    )
+
+    fireEvent.click(
+      screen.getByRole('button', { name: 'Close sponsorship information' }),
+    )
+    expect(
+      screen.queryByRole('heading', { name: 'How sponsorship works' }),
+    ).toBeNull()
+
+    fireEvent.click(infoButton)
+    fireEvent.keyDown(window, { key: 'Escape' })
+    expect(
+      screen.queryByRole('heading', { name: 'How sponsorship works' }),
+    ).toBeNull()
   })
 
   it('opens the local Placement Studio and returns to the campaign', async () => {

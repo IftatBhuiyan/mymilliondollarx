@@ -4,8 +4,8 @@
 
 - **Active milestone:** M1 — Public prototype and inventory model
 - **Active work package:** WP1.2 — Local Placement Studio proposal prototype
-- **Implementation status:** WP1.1 and the closed-model technical slice of WP1.2 are implemented and automated-tested. The campaign, open/closed vehicle viewer, local-only Studio, free-surface text/image projection, direct manipulation, provisional estimate, Credits route, social/contact rail, and explicit closed-view local-demo handoff are present. WP1.2 remains formally open until the real-WebGL desktop/mobile manipulation, representative-surface/oblique, footprint-eligibility, keyboard-location, and close-zoom rendered gates are evidenced. Measured inventory, trusted acceptance, written agreements, live payment, physical installation, hosting, and public operation remain M2–M4 work and must not be described as launch-ready.
-- **Last updated:** 2026-08-26
+- **Implementation status:** WP1.1 and the closed-model technical slice of WP1.2 are implemented and automated-tested. The campaign, open/closed vehicle viewer, local-only Studio, free-surface text/image projection, direct manipulation, provisional estimate, Credits route, social/contact rail, floating Studio prompt and sponsorship explainer, and explicit closed-view local-demo handoff are present. The owner has authorized WP4.1 to publish this bounded static prototype through GitHub Pages; that public preview does not close WP1.2's remaining real-WebGL desktop/mobile manipulation, representative-surface/oblique, footprint-eligibility, keyboard-location, or close-zoom gates and does not activate measured inventory, trusted acceptance, written agreements, live payment, physical installation, or broader public operations.
+- **Last updated:** 2026-08-27
 
 ## Success metrics
 
@@ -132,6 +132,8 @@ These command names are authoritative for M1; package bootstrap must provide the
 #### WP1.2 — Local Placement Studio proposal prototype
 
 - Add a discoverable `#studio` route that preserves the existing light technical design system and keeps the public campaign stage uncluttered.
+- Add one floating campaign-stage Studio prompt using **Brand my Model X** and **Put your brand in motion**, linked through the canonical Studio route. Keep its visual weight below the car/title and retain the existing preview-only, no-reservation boundary.
+- Pair that prompt with an accessible information control explaining the wrap/graphics concept, review standards, 12-month default term, defined Permanent option, campaign goal, draft-versus-agreement boundary, and direct contact path without inventing guaranteed exposure or an unbounded lifetime promise.
 - Add a compact, accessible social/contact rail immediately left of the campaign's vehicle-view switch, using direct profile links and a native email link without third-party embeds or tracking.
 - Let a visitor add local PNG/JPEG/WebP artwork or branding text, then directly drag the mark on the car, resize it from a visible corner handle, rotate it from a distinct rotation handle, select it, and undo, delete, or clear edits. Side width, height, and rotation inputs are optional precision/accessibility fallbacks and must update the same placement record as the on-car controls.
 - Decode an allowed local image before creating its placement, render that exact image on the concept proxy with aspect ratio and supported alpha transparency intact, and keep it local to the tab. Reject unsupported type, MIME mismatch, files over `5 MB`, and corrupt/undecodable PNG/JPEG/WebP content with an accessible error and no placement mutation.
@@ -150,6 +152,8 @@ These command names are authoritative for M1; package bootstrap must provide the
 
 WP1.2 acceptance criteria:
 
+- The floating Studio prompt renders its two phrases exactly once as one semantic, keyboard-reachable link to `STUDIO_HASH`; it does not replace the campaign H1, consume vehicle gestures outside its hit area, transmit data, or imply publication, approval, reservation, payment, guaranteed exposure, or Tesla affiliation. Its transform-only motion pauses on hover/focus and becomes static under reduced motion. Desktop and mobile layouts do not overlap essential stage controls or introduce horizontal overflow.
+- Its information button exposes an accessible, dismissible explanation of the deep-blue wrap plan, allowed branding formats, review boundaries, 12-month default, campaign-specific Permanent definition and end conditions, `$1,000,000` gross-sales goal, written-agreement requirement, and owner email. Escape and the visible close control dismiss it, keyboard focus remains usable, and the explainer never claims that a draft is installed, approved, reserved, permanent forever, or guaranteed to produce results.
 - The complete add → select → direct on-car move/corner-resize/rotate → estimate → undo/delete workflow works with text and a validated local image without requiring side-form dimensions for ordinary pointer use.
 - No panel/surface combobox or equivalent preselection control appears in the Studio. Pointer tests place both text and validated local images directly at representative eligible front, driver side, passenger side, rear, upper-body, curved, and corner hits; each can move to another eligible hit, resize, rotate, undo, delete, and clear.
 - Image tests use decodable PNG with transparency, JPEG, and WebP fixtures and prove that the selected pixels render in the Studio concept projection—not a placeholder—without stretching in projector space or losing alpha where supported. The explicit local-demo campaign preview receives the same image content and free-surface projection record so Studio-to-campaign continuity is visible.
@@ -227,6 +231,7 @@ Status: recorded for a future milestone; not active during the current M1 build.
 
 #### Work packages
 
+- **WP4.1 — GitHub Pages public prototype:** push the complete repository to the owner-created public remote, validate/build with pinned Node and the frozen pnpm lockfile, deploy only `dist` through GitHub's official Pages artifact workflow, derive Vite's base path from Pages metadata, and leave custom-domain DNS/GitHub-domain entry to the owner. This is a public preview of M1, not a revenue-ready launch.
 - Connect production domain, hosting, analytics/consent, email, monitoring, and live payments.
 - Launch initial inventory in a controlled tranche.
 - Publish the content/update cadence and fulfillment proof loop.
@@ -234,6 +239,7 @@ Status: recorded for a future milestone; not active during the current M1 build.
 
 #### M4 acceptance criteria
 
+- WP4.1's remote `main` matches the reviewed local commit; its Pages workflow passes the repository quality gates, deploys the static artifact, and the reported Pages URL returns the expected application shell/assets. The custom domain is not represented as connected until the owner completes GitHub Pages and DNS verification.
 - Production smoke tests and rollback procedures pass.
 - Public totals reconcile to the chosen accounting definition.
 - Inventory, payment, and fulfillment operations have owners and recovery procedures.

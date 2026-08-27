@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { CampaignHud } from './components/CampaignHud'
+import { CampaignStudioPrompt } from './components/CampaignStudioPrompt'
 import { CreditsPage } from './components/CreditsPage'
 import {
   DetailPanel,
@@ -228,6 +229,7 @@ export default function App() {
                 if (source) handleStartStory(source)
               }}
             />
+            <CampaignStudioPrompt />
             <SocialContactRail />
             <VehicleViewToggle value={vehicleView} onChange={setVehicleView} />
             <InteractionRail />

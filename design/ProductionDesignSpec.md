@@ -32,6 +32,8 @@ The following must remain true in every interactive state:
 
 The initial state may show only the following visible words and data templates. Do not add a tagline, explanatory paragraph, badge, eyebrow, testimonial, navigation label, or second call to action above the fold.
 
+Owner-approved M1 exception: one floating Placement Studio prompt may appear above the fold using **Brand my Model X** and **Put your brand in motion**, paired with one information-icon control for the owner-approved sponsorship explainer. This exception does not authorize other taglines, navigation, badges, testimonials, or marketing copy, and the prompt remains subject to the prototype's concept-only/no-reservation boundary.
+
 | Surface | Exact visible copy | Rule |
 | --- | --- | --- |
 | Title | `THE` / `MILLION DOLLAR` / `MODEL X` | Forced three-line lockup; render from natural-case source text with CSS uppercase. |

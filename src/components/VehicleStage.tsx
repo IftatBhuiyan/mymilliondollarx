@@ -153,8 +153,8 @@ class SceneErrorBoundary extends Component<
 }
 
 const modelPaths = {
-  open: '/models/model-x.glb',
-  closed: '/models/model-x-closed.glb',
+  open: `${import.meta.env.BASE_URL}models/model-x.glb`,
+  closed: `${import.meta.env.BASE_URL}models/model-x-closed.glb`,
 } as const
 
 function tuneVehicleMaterial(

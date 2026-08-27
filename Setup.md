@@ -2,21 +2,21 @@
 
 ## Current state
 
-Last verified: 2026-08-26 in `/Users/iftatbhuiyan/MillionDollarX`.
+Last verified: 2026-08-27 in `/Users/iftatbhuiyan/MillionDollarX`.
 
 - The workspace began as an empty directory.
-- Git was initialized on branch `main` for M1; no remote is configured.
+- Git was initialized on branch `main` for M1. The owner-created public remote is `https://github.com/IftatBhuiyan/mymilliondollarx.git`; push and Pages status are recorded in `Documentation.md` after each release attempt.
 - The M1 application stack is selected: React, TypeScript, Vite, Three.js through React Three Fiber/Drei, pnpm, Vitest, and Testing Library.
-- Exact application packages are installed from the reviewed `pnpm-lock.yaml`; no database, CMS, hosting provider, payment provider, analytics provider, automation, or external account is connected.
+- Exact application packages are installed from the reviewed `pnpm-lock.yaml`; GitHub Pages is the selected static public-preview host. No database, CMS, payment provider, analytics provider, upload service, or external runtime service is connected.
 - The active delivery target is a local public-experience prototype with no published inventory, a local-only Placement Studio, and no transmitting form or external service.
 
-The local bootstrap is complete. Production hosting, domain, data, commerce, monitoring, and operational setup have not started.
+The local bootstrap is complete. The owner authorized a GitHub Pages public prototype; custom-domain connection remains owner-controlled. Data, commerce, monitoring, fulfillment, and broader production operations have not started.
 
 ## Open production setup decisions
 
 - **Content model:** choose production CMS/database/storage boundaries after the source-controlled prototype.
-- **Hosting and deployment:** provider, preview workflow, production environment, and rollback method.
-- **Domain:** final domain, registrar/DNS ownership, and launch redirects.
+- **Hosting and deployment:** GitHub Pages hosts the static public prototype from the reviewed `main` branch. A revenue-ready production environment, monitoring, and rollback operator remain open.
+- **Domain:** the owner bought a domain and will enter it in GitHub Pages plus configure registrar DNS. The exact domain, redirect policy, and verification evidence are not committed until the owner confirms them.
 - **Sponsorship workflow:** inquiry-only, manual approval, self-serve checkout, or another model.
 - **Payments:** provider, supported methods/currencies, tax handling, refunds, chargebacks, and payout ownership.
 - **Identity and access:** whether sponsor, editor, or administrator accounts are needed.
@@ -36,8 +36,8 @@ Currently observed:
 
 Production prerequisites still to establish:
 
-1. Define the remote/review strategy for the initialized `main` repository and create a recoverable reviewed baseline.
-2. Select hosting and define preview/production boundaries.
+1. Keep the owner-created public GitHub remote and protected/reviewed `main` release history recoverable.
+2. Preserve the GitHub Pages public-preview boundary; define a revenue-ready production environment separately before commerce.
 3. Establish a secrets manager or provider environment-variable workflow before any service connection; commit only placeholder names, never secret values.
 4. Define deployment smoke tests, monitoring, release ownership, and rollback before public launch.
 5. Revalidate dependencies, external claims, accessibility, performance, and rendered-browser coverage in the chosen production environment.
