@@ -17,11 +17,11 @@ The local bootstrap is complete. The owner authorized a GitHub Pages public prot
 - repository: `https://github.com/IftatBhuiyan/mymilliondollarx`;
 - source branch: `main`;
 - Pages source: GitHub Actions;
-- GitHub Pages project URL: `https://iftatbhuiyan.github.io/mymilliondollarx/` (redirected after a custom domain is configured);
+- GitHub Pages project URL: `https://iftatbhuiyan.github.io/mymilliondollarx/`; while the custom-domain setting is active, this URL redirects to the custom domain and is not an independent fallback during DNS propagation;
 - workflow: `.github/workflows/deploy-pages.yml`;
 - deploy artifact: `dist` only;
 - deployment base: `actions/configure-pages` `base_path`, passed to Vite as `VITE_BASE_PATH`;
-- custom domain: `www.mymilliondollarx.com` is entered in GitHub Pages, but its current CNAME still targets `ext-sq.squarespace.com`; the owner must point it to `iftatbhuiyan.github.io` and complete GitHub's DNS/HTTPS verification. A custom-workflow Pages site does not require a committed `CNAME` file.
+- custom domain: `www.mymilliondollarx.com` is entered in GitHub Pages. The owner saved GitHub's requested four apex `A` records and the `www` CNAME to `iftatbhuiyan.github.io`; public-resolver propagation and GitHub HTTPS provisioning were still in progress at the latest check. Completion requires stable GitHub resolution, Pages verification, HTTPS enforcement, and live shell/asset/model smoke checks. A custom-workflow Pages site does not require a committed `CNAME` file.
 
 Every push to `main` runs the locked dependency install, test/typecheck/lint/format gates, Pages-aware production build, artifact upload, and deployment. `workflow_dispatch` permits a manual rerun. The workflow pins GitHub-owned actions to reviewed commit SHAs and uses the repository's exact Node `22.22.2` and pnpm `11.21.0` declarations.
 
@@ -29,7 +29,7 @@ Every push to `main` runs the locked dependency install, test/typecheck/lint/for
 
 - **Content model:** choose production CMS/database/storage boundaries after the source-controlled prototype.
 - **Hosting and deployment:** GitHub Pages hosts the static public prototype from the reviewed `main` branch. A revenue-ready production environment, monitoring, and rollback operator remain open.
-- **Domain:** the owner bought a domain and will enter it in GitHub Pages plus configure registrar DNS. The exact domain, redirect policy, and verification evidence are not committed until the owner confirms them.
+- **Domain:** the confirmed custom domain is `www.mymilliondollarx.com`, it is entered in GitHub Pages, and the owner has saved the requested Squarespace DNS records. Resolver propagation, canonical apex redirect behavior, HTTPS provisioning, and final live verification remain open until the cutover stabilizes.
 - **Sponsorship workflow:** inquiry-only, manual approval, self-serve checkout, or another model.
 - **Payments:** provider, supported methods/currencies, tax handling, refunds, chargebacks, and payout ownership.
 - **Identity and access:** whether sponsor, editor, or administrator accounts are needed.
